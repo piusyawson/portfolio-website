@@ -12,8 +12,8 @@ const projectsData = [
       "A modern portfolio website built with Next.js, React, and Tailwind CSS to showcase projects and skills.",
     image: "/projects/portfolio-image.png",
     tag: ["All", "Web"],
-    gitUrl: "/",
-    previewUrl: "/",
+    gitUrl: "https://github.com/piusyawson/portfolio-website",
+    previewUrl: "https://resilient-bubblegum-93f055.netlify.app",
   },
   {
     id: 2,
@@ -22,8 +22,8 @@ const projectsData = [
       "Responsive restaurant website featuring menu browsing, reservations, and modern UI design.",
     image: "/projects/restaurant-image.png",
     tag: ["All", "Web"],
-    gitUrl: "/",
-    previewUrl: "/",
+    gitUrl: "https://github.com/piusyawson/food-restaurant",
+    previewUrl:"https://food-resta.netlify.app/",
   },
 ];
 

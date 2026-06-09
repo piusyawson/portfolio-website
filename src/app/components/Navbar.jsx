@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import React, { useState } from "react";
 import NavLink from "./NavLink";
 import MenuOverlay from "./MenuOverlay";
@@ -26,15 +25,7 @@ const Navbar = () => {
 
   return (
     <nav className="fixed top-0 left-0 right-0 z-10 bg-[#121212]/80 backdrop-blur-sm">
-      <div className="flex flex-wrap items-center justify-between mx-auto px-4 py-4">
-        {/* Logo */}
-        <Link
-          href="/"
-          className="text-2xl md:text-4xl text-white font-semibold"
-        >
-          LOGO
-        </Link>
-
+      <div className="flex flex-wrap items-center justify-end mx-auto px-4 py-4">
         {/* Mobile Menu Button */}
         <div className="block md:hidden">
           {navbarOpen ? (
