@@ -44,10 +44,10 @@ const Footer = () => {
           </p>
 
           <div className="flex gap-4 mt-4 md:mt-0">
-            <Link href="https://github.com/yourusername" target="_blank">
+            <Link href="https://github.com/piusyawson" target="_blank">
               GitHub
             </Link>
-            <Link href="https://linkedin.com/in/yourusername" target="_blank">
+            <Link href="https://www.linkedin.com/in/pius-yawson-56195634a?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank">
               LinkedIn
             </Link>
           </div>

@@ -13,7 +13,7 @@ const projectsData = [
     image: "/projects/portfolio-image.png",
     tag: ["All", "Web"],
     gitUrl: "https://github.com/piusyawson/portfolio-website",
-    previewUrl: "https://resilient-bubblegum-93f055.netlify.app",
+    previewUrl: "https://pius-portfolio-website.netlify.app/",
   },
   {
     id: 2,
